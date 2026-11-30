@@ -51,6 +51,8 @@ export const site = {
 
 // Licensed Envato Elements photography, self-hosted as WebP in src/assets/img (key-<width>.webp).
 export const images = {
+  driveBefore: { file: 'driveBefore', w: 1600, h: 969, widths: [480, 800, 1200, 1600], alt: "Bare, sun-faded concrete driveway in front of a single-story home before coating" },
+  driveAfter: { file: 'driveAfter', w: 1600, h: 969, widths: [480, 800, 1200, 1600], alt: "Rendering of the same driveway with a gray decorative flake coating and a glossy topcoat" },
   river: { file: 'river', group: 'scene', w: 1600, h: 1200, widths: [480, 800, 1200, 1600], alt: "Wide river winding through dry desert country under a blue sky" },
   riverPalms: { file: 'riverPalms', group: 'scene', w: 1600, h: 1066, widths: [480, 800, 1200, 1600], alt: "Palm trees reflected in calm water beside a sunny bank" },
   riverWide: { file: 'riverWide', group: 'scene', w: 1600, h: 1066, widths: [480, 800, 1200, 1600], alt: "Desert river curving below distant mountain ranges" },
