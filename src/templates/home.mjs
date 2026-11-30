@@ -86,6 +86,23 @@ export function renderHome() {
   </div>
 </section>
 
+<section class="sec ba-sec" id="before-after" aria-labelledby="ba-h">
+  <div class="wrap">
+    <div class="sh rise"><h2 id="ba-h">Before and after: a driveway, bare and coated</h2><p>Slide the handle across, or use your arrow keys, to compare sun-faded concrete with a gray flake coating under a glossy sealed topcoat.</p></div>
+    <div class="ba rise" data-ba style="--pos:50%">
+      <figure class="ba__layer">${img('driveAfter', { keep: true, sizes: '(max-width: 1240px) 94vw, 1180px' })}<figcaption class="ba__tag ba__tag--after" aria-hidden="true">After</figcaption></figure>
+      <figure class="ba__layer ba__layer--before">${img('driveBefore', { keep: true, sizes: '(max-width: 1240px) 94vw, 1180px' })}<figcaption class="ba__tag ba__tag--before" aria-hidden="true">Before</figcaption></figure>
+      <span class="ba__handle" aria-hidden="true"><i></i></span>
+      <input class="ba__range" type="range" min="0" max="100" step="1" value="50" aria-label="Before and after comparison: move left to see more of the coated driveway, right to see more of the bare concrete" data-ba-range>
+    </div>
+    <div class="ba__work rise">
+      <h3>What goes into a finish like this</h3>
+      <p>Most of the job is preparation. The slab is ground to open the surface, cracks and joints are repaired, and a pigmented base coat is spread in the cool of the morning. Decorative flake is scattered into the wet base, then a light-stable polyaspartic topcoat seals it against sun, hot tires and river sand.</p>
+      <p class="ba__fine">The coated side of this slider is a computer-generated preview, shown to illustrate the finish. It is not a photo of a job we completed.</p>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="intro" aria-labelledby="intro-h">
   <div class="wrap two">
     <div class="rise">

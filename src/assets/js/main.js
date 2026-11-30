@@ -126,5 +126,17 @@
     });
   });
 
+  /* Before & after comparison slider */
+  $$('[data-ba]').forEach((ba) => {
+    const range = $('[data-ba-range]', ba); let drag = false;
+    const set = (v) => { v = Math.max(0, Math.min(100, v)); ba.style.setProperty('--pos', v + '%'); if (range) range.value = Math.round(v); };
+    const at = (e) => { const r = ba.getBoundingClientRect(); set(((e.clientX - r.left) / r.width) * 100); };
+    ba.addEventListener('pointerdown', (e) => { if (e.button) return; drag = true; ba.classList.add('is-dragging'); try { ba.setPointerCapture(e.pointerId); } catch {} at(e); });
+    ba.addEventListener('pointermove', (e) => drag && at(e));
+    const stop = () => { drag = false; ba.classList.remove('is-dragging'); };
+    ba.addEventListener('pointerup', stop); ba.addEventListener('pointercancel', stop);
+    range?.addEventListener('input', () => set(+range.value));
+  });
+
   $$('[data-year]').forEach((y) => (y.textContent = new Date().getFullYear()));
 })();
